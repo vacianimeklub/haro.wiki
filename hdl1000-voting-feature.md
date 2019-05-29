@@ -1,3 +1,5 @@
+# [HDL1000] Voting feature
+
 Draft started: 2019-05-29
 
 ## What changes and why?
