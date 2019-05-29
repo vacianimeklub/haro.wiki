@@ -16,5 +16,6 @@ The control flow should have a very similar implementation as https://github.com
 1. Get title (non-skippable)
 2. Get description (or skip)
 3. Get answers (or done when ready)
+4. Set mode: single- or multi-select
 
 ## Implementation
