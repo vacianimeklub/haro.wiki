@@ -1,5 +1,5 @@
 # Welcome to the haro wiki!
 
-## Decisions
+## Haro Decision Logs (HDLs) 😄 
 
-[[1000 - Voting|1000-voting]]
+[[HDL1000 - Voting|(HDL1000)-Voting-feature]]
