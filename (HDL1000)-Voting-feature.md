@@ -19,3 +19,7 @@ The control flow should have a very similar implementation as https://github.com
 4. Set mode: single- or multi-select
 
 ## Implementation
+
+## Learnings
+
+- Dispatcher priority matters. The conversation handler for this feature should have higher priority than the stats handler, as otherwise the stats handler will eat up all the updates before the conversation handler could process it.
