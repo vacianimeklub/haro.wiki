@@ -1,7 +1,5 @@
----
-Draft started: 2019-05-29
-Status: active
----
+- Draft started: 2019-05-29
+- Status: active
 
 ## What changes and why?
 
