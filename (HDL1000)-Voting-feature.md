@@ -1,4 +1,7 @@
+---
 Draft started: 2019-05-29
+Status: active
+---
 
 ## What changes and why?
 
@@ -19,6 +22,8 @@ The control flow should have a very similar implementation as https://github.com
 4. Set mode: single- or multi-select
 
 ## Implementation
+
+See https://github.com/vacianimeklub/haro/pull/2.
 
 ## Learnings
 
