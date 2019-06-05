@@ -1,7 +1,7 @@
 - Draft started: 2019-05-29
 - Status: active
 
-## What changes and why?
+## Decision and reasoning
 
 We would like to have a usable voting implementation in Haro. In the last few months, we reached the conclusion that the majority of the voting bots on Telegram are fairly unstable nowadays. Also, it would be better to have control over the data and to be able to customize the flow to our needs. In our case, we do weekly RSVP votings, where a templating functionality would be a huge improvement.
 
